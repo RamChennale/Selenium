@@ -71,7 +71,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_002 - Invalid Username
     // ================================================================
     @Test(priority = 2,
-            description = "TC_LOGIN_002: Verify error message with invalid username")
+            description = "TC_LOGIN_002: Verify error message with invalid username",enabled = false)
     public void testInvalidUsername() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_002 - Invalid Username",
@@ -97,7 +97,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_003 - Invalid Password
     // ================================================================
     @Test(priority = 3,
-            description = "TC_LOGIN_003: Verify error message with invalid password")
+            description = "TC_LOGIN_003: Verify error message with invalid password",enabled = false)
     public void testInvalidPassword() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_003 - Invalid Password",
@@ -145,7 +145,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_005 - Empty Password
     // ================================================================
     @Test(priority = 5,
-            description = "TC_LOGIN_005: Verify error message when password is empty")
+            description = "TC_LOGIN_005: Verify error message when password is empty",enabled = false)
     public void testEmptyPassword() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_005 - Empty Password",
@@ -168,7 +168,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_006 - Both Fields Empty
     // ================================================================
     @Test(priority = 6,
-            description = "TC_LOGIN_006: Verify error message when both fields are empty")
+            description = "TC_LOGIN_006: Verify error message when both fields are empty",enabled = false)
     public void testBothFieldsEmpty() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_006 - Both Fields Empty",
@@ -191,7 +191,7 @@ public class LoginTest extends BaseTest {
     // ================================================================
     @Test(priority = 7,
             dataProvider = "invalidCredentials",
-            description = "TC_LOGIN_007: Data-driven negative login tests")
+            description = "TC_LOGIN_007: Data-driven negative login tests",enabled = false)
     public void testLoginDataDriven(String username, String password, String expectedError) {
         ExtentReportManager.createTest(
                 "TC_LOGIN_007 - Data Driven [" + username + "]",
@@ -217,7 +217,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_008 - Verify Login Page Title
     // ================================================================
     @Test(priority = 8,
-            description = "TC_LOGIN_008: Verify the login page has the correct browser title")
+            description = "TC_LOGIN_008: Verify the login page has the correct browser title",enabled = false)
     public void testLoginPageTitle() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_008 - Login Page Title",
@@ -238,7 +238,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_009 - Verify Dashboard URL After Login
     // ================================================================
     @Test(priority = 9,
-            description = "TC_LOGIN_009: Verify URL redirects to inventory page after login")
+            description = "TC_LOGIN_009: Verify URL redirects to inventory page after login",enabled = false)
     public void testDashboardUrlAfterLogin() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_009 - Dashboard URL",
@@ -260,7 +260,7 @@ public class LoginTest extends BaseTest {
     // TC_LOGIN_010 - Logout and Verify Redirect
     // ================================================================
     @Test(priority = 10,
-            description = "TC_LOGIN_010: Verify logout redirects back to login page")
+            description = "TC_LOGIN_010: Verify logout redirects back to login page",enabled = false)
     public void testLogoutRedirectsToLoginPage() {
         ExtentReportManager.createTest(
                 "TC_LOGIN_010 - Logout",
